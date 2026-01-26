@@ -1,0 +1,23 @@
+Index: exampleProject/polls/admin.py
+IDEA additional info:
+Subsystem: com.intellij.openapi.diff.impl.patch.BaseRevisionTextPatchEP
+<+>from django.contrib import admin\r\n\r\nfrom .models import Question, Choice\r\n\r\n# Register your models here.\r\n\r\n@admin.register(Choice)\r\nclass ChoiceAdmin(admin.ModelAdmin):\r\n    list_display = ('choice_text', 'votes')\r\n\r\nclass ChoiceInline(admin.StackedInline): # Можно исепользовать admin.TabularInline\r\n    model = Choice\r\n\r\n@admin.register(Question)\r\nclass QuestionAdmin(admin.ModelAdmin):\r\n    inlines = [ChoiceInline]\r\n\r\n# admin.site.register(Choice)\r\n# admin.site.register(Question, QuestionAdmin)\r\n\r\n\r\n
+Subsystem: com.intellij.openapi.diff.impl.patch.CharsetEP
+<+>UTF-8
+===================================================================
+diff --git a/exampleProject/polls/admin.py b/exampleProject/polls/admin.py
+--- a/exampleProject/polls/admin.py	(revision 7013b7168ea0259f473233e08a9d30b9d435be5e)
++++ b/exampleProject/polls/admin.py	(date 1769424958538)
+@@ -4,9 +4,9 @@
+ 
+ # Register your models here.
+ 
+-@admin.register(Choice)
+-class ChoiceAdmin(admin.ModelAdmin):
+-    list_display = ('choice_text', 'votes')
++# @admin.register(Choice)
++# class ChoiceAdmin(admin.ModelAdmin):
++#     list_display = ('choice_text', 'votes')
+ 
+ class ChoiceInline(admin.StackedInline): # Можно исепользовать admin.TabularInline
+     model = Choice
