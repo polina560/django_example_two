@@ -36,7 +36,7 @@ cd [название-папки-проекта]
 ### 2. Установка зависимостей PHP
 
 ```shell
-python -m pip install Django psycopg2 djangorestframework django-unfold
+python -m pip install Django psycopg2 djangorestframework django-unfold python-dotenv
 ```
 
 ### 3. Установка зависимостей JavaScript
