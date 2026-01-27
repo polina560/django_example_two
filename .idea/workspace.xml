@@ -1,10 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
   <component name="ChangeListManager">
-    <list default="true" id="939f5204-f259-40e6-925e-144a1d10fe8a" name="Changes" comment="feat(users): расширена пользовательская модель">
+    <list default="true" id="939f5204-f259-40e6-925e-144a1d10fe8a" name="Changes" comment="feat(promocode): таблица промокодов">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/exampleProject/polls/admin.py" beforeDir="false" afterPath="$PROJECT_DIR$/exampleProject/polls/admin.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/exampleProject/polls/models.py" beforeDir="false" afterPath="$PROJECT_DIR$/exampleProject/polls/models.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/exampleProject/exampleProject/settings.py" beforeDir="false" afterPath="$PROJECT_DIR$/exampleProject/exampleProject/settings.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/exampleProject/polls/serializers.py" beforeDir="false" afterPath="$PROJECT_DIR$/exampleProject/polls/serializers.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/exampleProject/polls/urls.py" beforeDir="false" afterPath="$PROJECT_DIR$/exampleProject/polls/urls.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/exampleProject/polls/views.py" beforeDir="false" afterPath="$PROJECT_DIR$/exampleProject/polls/views.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -145,7 +147,7 @@
       <updated>1769410198616</updated>
       <workItem from="1769410199080" duration="15081000" />
       <workItem from="1769428754223" duration="9384000" />
-      <workItem from="1769496286395" duration="16560000" />
+      <workItem from="1769496286395" duration="21675000" />
     </task>
     <task id="LOCAL-00001" summary="редактирование моделей в админ панели; добавление вложенных форм;">
       <option name="closed" value="true" />
@@ -187,7 +189,15 @@
       <option name="project" value="LOCAL" />
       <updated>1769512129630</updated>
     </task>
-    <option name="localTasksCounter" value="6" />
+    <task id="LOCAL-00006" summary="feat(promocode): таблица промокодов">
+      <option name="closed" value="true" />
+      <created>1769516049896</created>
+      <option name="number" value="00006" />
+      <option name="presentableId" value="LOCAL-00006" />
+      <option name="project" value="LOCAL" />
+      <updated>1769516049896</updated>
+    </task>
+    <option name="localTasksCounter" value="7" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -210,7 +220,8 @@
     <MESSAGE value="обновлена админка" />
     <MESSAGE value="fix" />
     <MESSAGE value="feat(users): расширена пользовательская модель" />
-    <option name="LAST_COMMIT_MESSAGE" value="feat(users): расширена пользовательская модель" />
+    <MESSAGE value="feat(promocode): таблица промокодов" />
+    <option name="LAST_COMMIT_MESSAGE" value="feat(promocode): таблица промокодов" />
   </component>
   <component name="com.intellij.coverage.CoverageDataManagerImpl">
     <SUITE FILE_PATH="coverage/django_example_two$python_manage_py_runserver.coverage" NAME="python manage.py runserver Coverage Results" MODIFIED="1769498924884" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />

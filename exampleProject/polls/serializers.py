@@ -1,6 +1,7 @@
 from rest_framework import serializers
 
-from .models import Question, Choice
+from .models import Question, Choice, Promocode
+
 
 class ChoiceSerializer(serializers.ModelSerializer):
     class Meta:
@@ -23,3 +24,9 @@ class QuestionSerializer(serializers.ModelSerializer):
         model = Question
            # fields = '__all__'
         fields = ['id', 'question_text', 'pub_date', 'choices']
+
+
+class PromocodeSerializer(serializers.ModelSerializer):
+    class Meta:
+        model = Promocode
+        fields = ['promocode']
