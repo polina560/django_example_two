@@ -1,7 +1,7 @@
 from django.contrib import admin
 from django.contrib.auth.admin import UserAdmin
 
-from .models import Question, Choice, CustomUser
+from .models import Question, Choice, CustomUser, Promocode
 
 
 # @admin.register(Choice)
@@ -18,7 +18,6 @@ class QuestionAdmin(admin.ModelAdmin):
 # admin.site.register(Choice)
 # admin.site.register(Question, QuestionAdmin)
 
-# Определяем новый класс настроек для модели User
 class CustomUserAdmin(UserAdmin):
     # Добавляем новые поля в формы создания/редактирования в админке
     fieldsets = UserAdmin.fieldsets + (
@@ -30,5 +29,12 @@ class CustomUserAdmin(UserAdmin):
     )
 
 admin.site.register(CustomUser, CustomUserAdmin)
+
+
+@admin.register(Promocode)
+class PromocodeAdmin(admin.ModelAdmin):
+    list_display = ('title', 'promocode')
+    readonly_fields = ('count',)
+
 
 
