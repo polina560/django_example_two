@@ -1,10 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
   <component name="ChangeListManager">
-    <list default="true" id="939f5204-f259-40e6-925e-144a1d10fe8a" name="Changes" comment="обновлена админка">
+    <list default="true" id="939f5204-f259-40e6-925e-144a1d10fe8a" name="Changes" comment="fix">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/README.md" beforeDir="false" afterPath="$PROJECT_DIR$/README.md" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/exampleProject/exampleProject/settings.py" beforeDir="false" afterPath="$PROJECT_DIR$/exampleProject/exampleProject/settings.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/exampleProject/exampleProject/urls.py" beforeDir="false" afterPath="$PROJECT_DIR$/exampleProject/exampleProject/urls.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/exampleProject/polls/admin.py" beforeDir="false" afterPath="$PROJECT_DIR$/exampleProject/polls/admin.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/exampleProject/polls/models.py" beforeDir="false" afterPath="$PROJECT_DIR$/exampleProject/polls/models.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -49,6 +52,7 @@
   <component name="PropertiesComponent"><![CDATA[{
   "keyToString": {
     "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "Python.python manage.py runserver.executor": "Run",
     "RunOnceActivity.OpenDjangoStructureViewOnStart": "true",
     "RunOnceActivity.ShowReadmeOnStart": "true",
     "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
@@ -71,7 +75,31 @@
       <recent name="C:\Users\p.bobrova\PycharmProjects\django_example_two" />
     </key>
   </component>
-  <component name="RunManager">
+  <component name="RunManager" selected="Python.python manage.py runserver">
+    <configuration name="python manage.py runserver" type="PythonConfigurationType" factoryName="Python" temporary="true">
+      <module name="django_example_two" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <EXTENSION ID="PythonCoverageRunConfigurationExtension" runner="coverage.py" />
+      <option name="RUN_TOOL" value="" />
+      <option name="SCRIPT_NAME" value="manage.py" />
+      <option name="PARAMETERS" value="runserver" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
     <configuration name="django_example_two" type="Python.DjangoServer" factoryName="Django server">
       <module name="django_example_two" />
       <option name="ENV_FILES" value="" />
@@ -97,6 +125,11 @@
       <option name="customRunCommand" value="" />
       <method v="2" />
     </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="Python.python manage.py runserver" />
+      </list>
+    </recent_temporary>
   </component>
   <component name="SharedIndexes">
     <attachedChunks>
@@ -114,7 +147,8 @@
       <option name="presentableId" value="Default" />
       <updated>1769410198616</updated>
       <workItem from="1769410199080" duration="15081000" />
-      <workItem from="1769428754223" duration="8709000" />
+      <workItem from="1769428754223" duration="9384000" />
+      <workItem from="1769496286395" duration="12647000" />
     </task>
     <task id="LOCAL-00001" summary="редактирование моделей в админ панели; добавление вложенных форм;">
       <option name="closed" value="true" />
@@ -140,7 +174,15 @@
       <option name="project" value="LOCAL" />
       <updated>1769434126501</updated>
     </task>
-    <option name="localTasksCounter" value="4" />
+    <task id="LOCAL-00004" summary="fix">
+      <option name="closed" value="true" />
+      <created>1769438630367</created>
+      <option name="number" value="00004" />
+      <option name="presentableId" value="LOCAL-00004" />
+      <option name="project" value="LOCAL" />
+      <updated>1769438630367</updated>
+    </task>
+    <option name="localTasksCounter" value="5" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -161,6 +203,10 @@
     <MESSAGE value="редактирование моделей в админ панели; добавление вложенных форм;" />
     <MESSAGE value="README.md" />
     <MESSAGE value="обновлена админка" />
-    <option name="LAST_COMMIT_MESSAGE" value="обновлена админка" />
+    <MESSAGE value="fix" />
+    <option name="LAST_COMMIT_MESSAGE" value="fix" />
+  </component>
+  <component name="com.intellij.coverage.CoverageDataManagerImpl">
+    <SUITE FILE_PATH="coverage/django_example_two$python_manage_py_runserver.coverage" NAME="python manage.py runserver Coverage Results" MODIFIED="1769498924884" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
   </component>
 </project>

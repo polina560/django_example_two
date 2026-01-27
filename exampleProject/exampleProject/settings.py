@@ -42,7 +42,6 @@ INSTALLED_APPS = [
     'django.contrib.staticfiles',
     'polls.apps.PollsConfig',
     'rest_framework',
-
 ]
 
 UNFOLD = {
@@ -51,6 +50,8 @@ UNFOLD = {
     "SITE_HEADER": "Админ-панель",           # Заголовок в шапке
     "SITE_ICON": "/static/logo.svg",         # Путь к логотипу (SVG/PNG)
 }
+
+AUTH_USER_MODEL = 'polls.CustomUser'
 
 MIDDLEWARE = [
     'django.middleware.security.SecurityMiddleware',
@@ -94,7 +95,6 @@ DATABASES = {
         'PASSWORD': os.environ.get('DB_PASSWORD')
     }
 }
-
 # Password validation
 # https://docs.djangoproject.com/en/5.2/ref/settings/#auth-password-validators
 

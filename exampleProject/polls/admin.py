@@ -1,8 +1,8 @@
 from django.contrib import admin
+from django.contrib.auth.admin import UserAdmin
 
-from .models import Question, Choice
+from .models import Question, Choice, CustomUser
 
-# Register your models here.
 
 # @admin.register(Choice)
 # class ChoiceAdmin(admin.ModelAdmin):
@@ -17,5 +17,18 @@ class QuestionAdmin(admin.ModelAdmin):
 
 # admin.site.register(Choice)
 # admin.site.register(Question, QuestionAdmin)
+
+# Определяем новый класс настроек для модели User
+class CustomUserAdmin(UserAdmin):
+    # Добавляем новые поля в формы создания/редактирования в админке
+    fieldsets = UserAdmin.fieldsets + (
+        ('Дополнительная информация', {'fields': ('avatar', 'date_of_birth')}),
+    )
+    # Добавляем новые поля в форму добавления пользователя
+    add_fieldsets = UserAdmin.add_fieldsets + (
+        ('Дополнительная информация', {'fields': ('avatar', 'date_of_birth')}),
+    )
+
+admin.site.register(CustomUser, CustomUserAdmin)
 
 

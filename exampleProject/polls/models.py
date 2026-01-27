@@ -1,3 +1,4 @@
+from django.contrib.auth.models import AbstractUser, User
 from django.db import models
 
 
@@ -18,3 +19,10 @@ class Choice(models.Model):
 
     def __str__(self):
         return self.choice_text
+
+class CustomUser(AbstractUser):
+    avatar = models.ImageField(upload_to='users/avatars/', blank=True, null=True, verbose_name='Аватар')
+    date_of_birth = models.DateField(blank=True, null=True, verbose_name='Дата рождения')
+
+    def __str__(self):
+        return self.username
